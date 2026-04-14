@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vdemo1_xor
+Z0 !s110 1776106073
+!i10b 1
+!s100 l:3m`kUkfbf^`^W]D?0JF1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IhZFZmLl[7^`:H<1JnOmV01
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/freon/Documents/demo1_xor
+w1776106017
+8C:/Users/freon/Documents/demo1_xor/demo1_xor.v
+FC:/Users/freon/Documents/demo1_xor/demo1_xor.v
+!i122 6
+L0 14 17
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776106073.000000
+!s107 C:/Users/freon/Documents/demo1_xor/demo1_xor.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/freon/Documents/demo1_xor/demo1_xor.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtestbench
+R0
+!i10b 1
+!s100 bgYd^W:YM6DRV9GzoF:7@0
+R1
+I6X1YlO`2c;;eLce`K5APk1
+R2
+R3
+w1776105470
+8C:/Users/freon/Documents/demo1_xor/testbench.v
+FC:/Users/freon/Documents/demo1_xor/testbench.v
+!i122 7
+L0 3 24
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/freon/Documents/demo1_xor/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/freon/Documents/demo1_xor/testbench.v|
+!i113 1
+R6
+R7
