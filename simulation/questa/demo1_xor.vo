@@ -17,7 +17,7 @@
 // PROGRAM "Quartus Prime"
 // VERSION "Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition"
 
-// DATE "04/14/2026 02:27:41"
+// DATE "04/16/2026 10:58:54"
 
 // 
 // Device: Altera EP4CE115F29C7 Package FBGA780
@@ -57,7 +57,7 @@ tri1 devoe;
 wire \Y~output_o ;
 wire \A~input_o ;
 wire \B~input_o ;
-wire \u5~0_combout ;
+wire \Add0~0_combout ;
 
 
 hard_block auto_generated_inst(
@@ -67,7 +67,7 @@ hard_block auto_generated_inst(
 
 // Location: IOOBUF_X0_Y26_N16
 cycloneive_io_obuf \Y~output (
-	.i(\u5~0_combout ),
+	.i(\Add0~0_combout ),
 	.oe(vcc),
 	.seriesterminationcontrol(16'b0000000000000000),
 	.devoe(devoe),
@@ -99,20 +99,20 @@ defparam \B~input .simulate_z_as = "z";
 // synopsys translate_on
 
 // Location: LCCOMB_X1_Y27_N24
-cycloneive_lcell_comb \u5~0 (
+cycloneive_lcell_comb \Add0~0 (
 // Equation(s):
-// \u5~0_combout  = \A~input_o  $ (\B~input_o )
+// \Add0~0_combout  = \A~input_o  $ (\B~input_o )
 
 	.dataa(\A~input_o ),
 	.datab(gnd),
 	.datac(gnd),
 	.datad(\B~input_o ),
 	.cin(gnd),
-	.combout(\u5~0_combout ),
+	.combout(\Add0~0_combout ),
 	.cout());
 // synopsys translate_off
-defparam \u5~0 .lut_mask = 16'h55AA;
-defparam \u5~0 .sum_lutc_input = "datac";
+defparam \Add0~0 .lut_mask = 16'h55AA;
+defparam \Add0~0 .sum_lutc_input = "datac";
 // synopsys translate_on
 
 assign Y = \Y~output_o ;

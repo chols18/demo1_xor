@@ -17,14 +17,7 @@ module demo1_xor(Y,A,B);
 	input  B;
 	output Y;
 	
-	//nets
-	wire w1,w2,w3,w4;
-	
-	//xor gate
-	or u5(Y,w3,w4);
-	and u2(w3,w1,B);
-	and u4(w4,w2,A);
-	not u1(w1,A);
-	not u3(w2,B);
+	//xor_gate
+	assign Y = (~A & B) + (A & ~B);
 			
 endmodule

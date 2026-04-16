@@ -1,5 +1,5 @@
 Fitter report for demo1_xor
-Tue Apr 14 02:27:23 2026
+Thu Apr 16 10:58:38 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -63,7 +63,7 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Fitter Summary                                                                       ;
 +------------------------------------+-------------------------------------------------+
-; Fitter Status                      ; Successful - Tue Apr 14 02:27:23 2026           ;
+; Fitter Status                      ; Successful - Thu Apr 16 10:58:38 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; demo1_xor                                       ;
 ; Top-level Entity Name              ; demo1_xor                                       ;
@@ -197,7 +197,7 @@ on the Quartus Prime software download page.
 +--------------+
 ; Pin-Out File ;
 +--------------+
-The pin-out file can be found in C:/Users/freon/Documents/demo1_xor/output_files/demo1_xor.pin.
+The pin-out file can be found in C:/Users/freon/Documents/demo_fpga/To9/demo1_xor/output_files/demo1_xor.pin.
 
 
 +---------------------------------------------------------------------+
@@ -1208,9 +1208,9 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; Source Pin / Fanout ; Pad To Core Index ; Setting ;
 +---------------------+-------------------+---------+
 ; A                   ;                   ;         ;
-;      - u5~0         ; 0                 ; 6       ;
+;      - Add0~0       ; 0                 ; 6       ;
 ; B                   ;                   ;         ;
-;      - u5~0         ; 0                 ; 6       ;
+;      - Add0~0       ; 0                 ; 6       ;
 +---------------------+-------------------+---------+
 
 
@@ -1439,7 +1439,7 @@ Info (176215): I/O bank details before I/O pin placement
         Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  57 pins available
         Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  72 pins available
         Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
-Info (171121): Fitter preparation operations ending: elapsed time is 00:00:02
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
 Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
 Info (170189): Fitter placement preparation operations beginning
 Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
@@ -1453,23 +1453,23 @@ Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were
     Info (170201): Optimizations that may affect the design's routability were skipped
     Info (170200): Optimizations that may affect the design's timing were skipped
 Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
-Info (11888): Total time spent on timing analysis during the Fitter is 0.09 seconds.
+Info (11888): Total time spent on timing analysis during the Fitter is 0.08 seconds.
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
-Info (144001): Generated suppressed messages file C:/Users/freon/Documents/demo1_xor/output_files/demo1_xor.fit.smsg
+Info (144001): Generated suppressed messages file C:/Users/freon/Documents/demo_fpga/To9/demo1_xor/output_files/demo1_xor.fit.smsg
 Info: Quartus Prime Fitter was successful. 0 errors, 6 warnings
-    Info: Peak virtual memory: 5428 megabytes
-    Info: Processing ended: Tue Apr 14 02:27:23 2026
-    Info: Elapsed time: 00:00:24
-    Info: Total CPU time (on all processors): 00:00:28
+    Info: Peak virtual memory: 5397 megabytes
+    Info: Processing ended: Thu Apr 16 10:58:39 2026
+    Info: Elapsed time: 00:00:22
+    Info: Total CPU time (on all processors): 00:00:26
 
 
 +----------------------------+
 ; Fitter Suppressed Messages ;
 +----------------------------+
-The suppressed messages can be found in C:/Users/freon/Documents/demo1_xor/output_files/demo1_xor.fit.smsg.
+The suppressed messages can be found in C:/Users/freon/Documents/demo_fpga/To9/demo1_xor/output_files/demo1_xor.fit.smsg.
 
 

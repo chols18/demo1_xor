@@ -1,8 +1,8 @@
 |demo1_xor
-Y << u5.DB_MAX_OUTPUT_PORT_TYPE
-A => u4.IN0
-A => u2.IN0
-B => u2.IN1
-B => u4.IN1
+Y << Add0.DB_MAX_OUTPUT_PORT_TYPE
+A => Y.IN0
+A => Y.IN0
+B => Y.IN1
+B => Y.IN1
 
 

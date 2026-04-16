@@ -1,0 +1,10 @@
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:05:48 on Apr 16,2026
+# Loading work.testbench
+# Loading work.demo1_xor
+add wave -position end  sim:/testbench/a
+add wave -position end  sim:/testbench/b
+add wave -position end  sim:/testbench/y
+run
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/freon/Documents/demo_fpga/To9/demo1_xor/wave.do
