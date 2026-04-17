@@ -17,7 +17,7 @@
 // PROGRAM "Quartus Prime"
 // VERSION "Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition"
 
-// DATE "04/16/2026 10:58:54"
+// DATE "04/16/2026 11:58:52"
 
 // 
 // Device: Altera EP4CE115F29C7 Package FBGA780
@@ -38,9 +38,9 @@ input 	A;
 input 	B;
 
 // Design Ports Information
-// Y	=>  Location: PIN_W2,	 I/O Standard: 2.5 V,	 Current Strength: Default
-// A	=>  Location: PIN_AB2,	 I/O Standard: 2.5 V,	 Current Strength: Default
-// B	=>  Location: PIN_AB1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// Y	=>  Location: PIN_G19,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// A	=>  Location: PIN_AB28,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// B	=>  Location: PIN_AC28,	 I/O Standard: 2.5 V,	 Current Strength: Default
 
 
 wire gnd;
@@ -55,8 +55,8 @@ tri1 devclrn;
 tri1 devpor;
 tri1 devoe;
 wire \Y~output_o ;
-wire \A~input_o ;
 wire \B~input_o ;
+wire \A~input_o ;
 wire \Add0~0_combout ;
 
 
@@ -65,7 +65,7 @@ hard_block auto_generated_inst(
 	.devclrn(devclrn),
 	.devoe(devoe));
 
-// Location: IOOBUF_X0_Y26_N16
+// Location: IOOBUF_X69_Y73_N16
 cycloneive_io_obuf \Y~output (
 	.i(\Add0~0_combout ),
 	.oe(vcc),
@@ -78,17 +78,7 @@ defparam \Y~output .bus_hold = "false";
 defparam \Y~output .open_drain_output = "false";
 // synopsys translate_on
 
-// Location: IOIBUF_X0_Y27_N15
-cycloneive_io_ibuf \A~input (
-	.i(A),
-	.ibar(gnd),
-	.o(\A~input_o ));
-// synopsys translate_off
-defparam \A~input .bus_hold = "false";
-defparam \A~input .simulate_z_as = "z";
-// synopsys translate_on
-
-// Location: IOIBUF_X0_Y27_N22
+// Location: IOIBUF_X115_Y14_N1
 cycloneive_io_ibuf \B~input (
 	.i(B),
 	.ibar(gnd),
@@ -98,15 +88,25 @@ defparam \B~input .bus_hold = "false";
 defparam \B~input .simulate_z_as = "z";
 // synopsys translate_on
 
-// Location: LCCOMB_X1_Y27_N24
+// Location: IOIBUF_X115_Y17_N1
+cycloneive_io_ibuf \A~input (
+	.i(A),
+	.ibar(gnd),
+	.o(\A~input_o ));
+// synopsys translate_off
+defparam \A~input .bus_hold = "false";
+defparam \A~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X114_Y17_N8
 cycloneive_lcell_comb \Add0~0 (
 // Equation(s):
-// \Add0~0_combout  = \A~input_o  $ (\B~input_o )
+// \Add0~0_combout  = \B~input_o  $ (\A~input_o )
 
-	.dataa(\A~input_o ),
+	.dataa(\B~input_o ),
 	.datab(gnd),
 	.datac(gnd),
-	.datad(\B~input_o ),
+	.datad(\A~input_o ),
 	.cin(gnd),
 	.combout(\Add0~0_combout ),
 	.cout());
